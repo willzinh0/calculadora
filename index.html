@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./img/accessories-calculator_36284.png" type="">
+    <title>Calculadora</title>
+</head>
+<body>
+    <!--conteiner principal-->
+    <div class="calculadora">
+
+        <input type="text" id="tela" disabled>
+        <!--area que contem todas as linhas dos botoes-->
+        <div class="botoes">
+          <!--primeira linha de botoes-->
+            <div class="linha-botoes">
+             <button class="botao-limpar" onclick="limpartela()">C</button>
+             <button class ="operador" onclick="adicionarvalor('/')">/</button>
+             <button class="operador " onclick="adicionarvalor('*')">*</button>
+             <button onclick="apagarultimo()">del</button>   
+            </div>
+            <!--segunda linha de botoes-->
+
+            <div class="linha-botoes">
+                <button onclick="adicionarvalor('7')">7</button>
+                <button onclick="adicionarvalor('8')">8</button>
+                <button onclick="adicionarvalor('9')">9</button>
+                <button class="operador" onclick="adicionarvalor('-')">-</button>
+            </div>
+            <!--terceira linha-->
+            <div class="linha-botoes">
+
+                <button onclick="adicionarvalor('4')">4</button>
+                <button onclick="adicionarvalor('5')">5</button>
+                <button onclick="adicionarvalor('6')">6</button>
+                <button class="operador" onclick="adicionarvalor('+')">+</button>
+
+            </div>
+            <!--quarta linha-->
+            <div class="linha-botoes">
+                <button onclick="adicionarvalor('1')">1</button>
+                <button onclick="adicionarvalor('2')">2</button>
+                <button onclick="adicionarvalor('3')">3</button>
+                <button class="botao-igual" onclick="calcularresultado()">=</button>
+            </div>
+            <!--ultima linha -->
+            <div class="linha-botoes">
+                <button class="botao-zero" onclick="adicionarvalor('0')">0</button>
+                <button onclick="adicionarvalor('.')">.</button>
+
+            </div>
+
+
+        </div>
+
+        
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+    <script src="./main.js"></script>
+</body>
+</html>
